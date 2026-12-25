@@ -1,16 +1,17 @@
 # Limitry Agent Skills
 
-Official coding-agent skills for **Limitry** — make your API and MCP safe for AI agents.
+Official coding-agent skills for [Limitry](https://limitry.com) — make your API and MCP safe for AI agents.
 
 ## Included Skills
 
-- [`limitry/SKILL.md`](./limitry/SKILL.md) — Audits HTTP API routes (Hono, Express, Fastify, Next.js, FastAPI) and MCP tools (`@modelcontextprotocol/sdk`, `FastMCP`) for high-impact actions and wires transparent Limitry guardrails, velocity circuit breakers, and white-label human approvals.
+- [`limitry/SKILL.md`](./limitry/SKILL.md) — Audits HTTP API routes (Hono, Express, Fastify, Next.js, FastAPI) and MCP tools (`@modelcontextprotocol/sdk`, `FastMCP`) for high-impact actions and wires white-label Limitry guardrails, velocity circuit breakers, and human approvals.
 
-## Documentation
+## Links
 
-- [CLI & Coding Agent Skill Docs](https://limitry.com/docs/cli-and-skill/)
-- [Limitry Website](https://limitry.com)
+- **Website:** [limitry.com](https://limitry.com)
+- **CLI & Skill Docs:** [limitry.com/docs/cli-and-skill/](https://limitry.com/docs/cli-and-skill/)
+- **Product Hub & Issues:** [`limitry/limitry`](https://github.com/limitry/limitry)
 
 ---
 
-> *This repository is an automated public mirror synced with GitHub-verified commits by the Limitry Release GitHub App. Please report issues here or in [`limitry/limitry`](https://github.com/limitry/limitry/issues).*
+*Built by [Omsome](https://omsome.com). Public repositories in `limitry` are synced and released automatically by the Limitry Release App.*
